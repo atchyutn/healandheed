@@ -13,7 +13,7 @@ import { site } from '../data/site';
 import { breadcrumbSchema, faqSchema, webPageSchema } from '../lib/schema';
 
 const description =
-  'Occupational, behaviour, speech therapy and special education for children in L.B. Nagar, Hyderabad. Personalised in-person and online support.';
+  'Speech, occupational and behaviour therapy and special education in L.B. Nagar, Hyderabad. Heal & Heed child development centre. Call or WhatsApp 74168 48323, Mon-Sat 9 AM to 6 PM.';
 
 const serviceListSchema = {
   '@context': 'https://schema.org',
@@ -50,7 +50,7 @@ const schemas = [
 ---
 
 <BaseLayout
-  title="Child Therapy & Special Education Services"
+  title="Child Therapy Services in L.B. Nagar, Hyderabad"
   description={description}
   jsonLd={schemas}
 >
@@ -156,6 +156,20 @@ const schemas = [
                 </li>
               ))}
             </ul>
+            {
+              service.slug === 'occupational-therapy' && (
+                <p class="lead">
+                  Learn more about <a href="/occupational-therapy/">occupational therapy in L.B. Nagar</a> at Heal &amp; Heed.
+                </p>
+              )
+            }
+            {
+              service.slug === 'speech-therapy' && (
+                <p class="lead">
+                  Learn more about <a href="/speech-therapy/">speech therapy in L.B. Nagar</a> at Heal &amp; Heed.
+                </p>
+              )
+            }
             <div class="service-row__actions">
               <a class="btn" href="/online-sessions/" data-track="booking">
                 Ask about {service.title.toLowerCase()}
