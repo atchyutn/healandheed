@@ -27,6 +27,7 @@ export type LandingPage = {
   breadcrumb: string;
   eyebrow: string;
   title: string;
+  seoTitle?: string;
   accent: string;
   lead: string;
   description: string;
@@ -465,10 +466,11 @@ export const landingPages: LandingPage[] = [
     breadcrumb: 'Autism support',
     eyebrow: 'Parent guide · Hyderabad',
     title: 'Autism support',
+    seoTitle: 'Autism Support in L.B. Nagar, Hyderabad',
     accent: 'that starts with the child.',
     lead: 'A clear, parent-friendly guide to how our team supports children with autism through communication, daily living, behaviour and learning — right here in Hyderabad.',
     description:
-      'Autism support and therapy options in Hyderabad for families in L.B. Nagar. Learn how communication, occupational, behaviour and learning support can help. Contact our clinical team.',
+      'Autism support in L.B. Nagar, Hyderabad at Heal & Heed. Speech, occupational, behaviour therapy and special education, planned around your child. Call 74168 48323, Mon-Sat 9 AM to 6 PM.',
     badge: 'Written for parents · Reviewed by clinicians',
     icon: 'heart',
     tone: 'pink',

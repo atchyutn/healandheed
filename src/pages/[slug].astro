@@ -71,7 +71,7 @@ if (page.kind === 'service' && page.serviceName) {
 ---
 
 <BaseLayout
-  title={`${page.title} ${page.accent}`}
+  title={page.seoTitle ?? `${page.title} ${page.accent}`}
   description={page.description}
   jsonLd={pageSchemas}
 >
